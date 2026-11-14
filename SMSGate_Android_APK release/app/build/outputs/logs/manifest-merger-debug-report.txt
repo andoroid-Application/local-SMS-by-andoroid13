@@ -1,0 +1,103 @@
+-- Merging decision tree log ---
+manifest
+ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:2:1-50:12
+INJECTED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:2:1-50:12
+INJECTED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:2:1-50:12
+INJECTED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:2:1-50:12
+	package
+		INJECTED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml
+	android:versionName
+		INJECTED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml
+	android:versionCode
+		INJECTED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml
+	xmlns:android
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:2:11-69
+uses-permission#android.permission.INTERNET
+ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:4:5-67
+	android:name
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:4:22-64
+uses-permission#android.permission.READ_CONTACTS
+ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:5:5-72
+	android:name
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:5:22-69
+uses-permission#android.permission.POST_NOTIFICATIONS
+ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:6:5-77
+	android:name
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:6:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE
+ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:7:5-77
+	android:name
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:7:22-74
+uses-permission#android.permission.FOREGROUND_SERVICE_DATA_SYNC
+ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:8:5-87
+	android:name
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:8:22-84
+application
+ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:10:5-48:19
+INJECTED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:10:5-48:19
+	android:extractNativeLibs
+		INJECTED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml
+	android:label
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:12:9-30
+	android:roundIcon
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:14:9-54
+	android:icon
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:13:9-43
+	android:theme
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:11:9-72
+	android:usesCleartextTraffic
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:15:9-44
+activity#jp.example.smsgateshare.MainActivity
+ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:17:9-27:20
+	android:launchMode
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:19:13-43
+	android:exported
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:20:13-36
+	android:name
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:18:13-41
+intent-filter#action:name:android.intent.action.MAIN+category:name:android.intent.category.LAUNCHER
+ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:22:13-25:29
+action#android.intent.action.MAIN
+ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:23:17-69
+	android:name
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:23:25-66
+category#android.intent.category.LAUNCHER
+ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:24:17-77
+	android:name
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:24:27-74
+activity#jp.example.smsgateshare.ReplyActivity
+ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:30:9-36:116
+	android:excludeFromRecents
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:34:13-46
+	android:launchMode
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:33:13-44
+	android:exported
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:32:13-37
+	android:supportsPictureInPicture
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:35:13-52
+	android:configChanges
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:36:13-113
+	android:name
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:31:13-42
+receiver#jp.example.smsgateshare.SmsReplyReceiver
+ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:39:9-41:40
+	android:exported
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:41:13-37
+	android:name
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:40:13-45
+service#jp.example.smsgateshare.SmsMonitorService
+ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:43:9-46:56
+	android:exported
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:45:13-37
+	android:foregroundServiceType
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:46:13-53
+	android:name
+		ADDED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:44:13-46
+uses-sdk
+INJECTED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml reason: use-sdk injection requested
+INJECTED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml
+INJECTED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml
+	android:targetSdkVersion
+		INJECTED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml
+	android:minSdkVersion
+		INJECTED from C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml

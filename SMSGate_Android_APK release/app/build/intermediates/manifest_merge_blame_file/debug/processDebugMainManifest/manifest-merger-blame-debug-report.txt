@@ -1,0 +1,95 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="jp.example.smsgateshare"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="26"
+9        android:targetSdkVersion="35" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:4:5-67
+11-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:4:22-64
+12    <uses-permission android:name="android.permission.READ_CONTACTS" />
+12-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:5:5-72
+12-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:5:22-69
+13    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+13-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:6:5-77
+13-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:6:22-74
+14    <uses-permission android:name="android.permission.FOREGROUND_SERVICE" />
+14-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:7:5-77
+14-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:7:22-74
+15    <uses-permission android:name="android.permission.FOREGROUND_SERVICE_DATA_SYNC" />
+15-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:8:5-87
+15-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:8:22-84
+16
+17    <application
+17-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:10:5-48:19
+18        android:debuggable="true"
+19        android:extractNativeLibs="false"
+20        android:icon="@mipmap/ic_launcher"
+20-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:13:9-43
+21        android:label="メッセージ"
+21-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:12:9-30
+22        android:roundIcon="@mipmap/ic_launcher_round"
+22-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:14:9-54
+23        android:theme="@android:style/Theme.Material.Light.NoActionBar"
+23-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:11:9-72
+24        android:usesCleartextTraffic="true" >
+24-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:15:9-44
+25        <activity
+25-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:17:9-27:20
+26            android:name="jp.example.smsgateshare.MainActivity"
+26-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:18:13-41
+27            android:exported="true"
+27-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:20:13-36
+28            android:launchMode="singleTop" >
+28-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:19:13-43
+29            <intent-filter>
+29-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:22:13-25:29
+30                <action android:name="android.intent.action.MAIN" />
+30-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:23:17-69
+30-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:23:25-66
+31
+32                <category android:name="android.intent.category.LAUNCHER" />
+32-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:24:17-77
+32-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:24:27-74
+33            </intent-filter>
+34        </activity>
+35
+36        <!-- 通知の「PiPで返信」から開く返信画面。ピクチャーインピクチャーで表示できる。 -->
+37        <activity
+37-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:30:9-36:116
+38            android:name="jp.example.smsgateshare.ReplyActivity"
+38-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:31:13-42
+39            android:configChanges="screenSize|smallestScreenSize|screenLayout|orientation|keyboardHidden|uiMode"
+39-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:36:13-113
+40            android:excludeFromRecents="true"
+40-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:34:13-46
+41            android:exported="false"
+41-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:32:13-37
+42            android:launchMode="singleTask"
+42-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:33:13-44
+43            android:supportsPictureInPicture="true" />
+43-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:35:13-52
+44
+45        <!-- 通知の「返信」ボタンからのインライン返信を送信する。 -->
+46        <receiver
+46-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:39:9-41:40
+47            android:name="jp.example.smsgateshare.SmsReplyReceiver"
+47-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:40:13-45
+48            android:exported="false" />
+48-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:41:13-37
+49
+50        <service
+50-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:43:9-46:56
+51            android:name="jp.example.smsgateshare.SmsMonitorService"
+51-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:44:13-46
+52            android:exported="false"
+52-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:45:13-37
+53            android:foregroundServiceType="dataSync" />
+53-->C:\Users\user\Downloads\SMSGate_Android_APK release\app\src\main\AndroidManifest.xml:46:13-53
+54    </application>
+55
+56</manifest>

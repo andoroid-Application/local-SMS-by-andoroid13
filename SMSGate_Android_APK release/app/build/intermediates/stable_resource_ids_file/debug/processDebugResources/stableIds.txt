@@ -1,0 +1,4 @@
+jp.example.smsgateshare:mipmap/ic_launcher_round = 0x7f020002
+jp.example.smsgateshare:mipmap/ic_launcher_foreground = 0x7f020001
+jp.example.smsgateshare:mipmap/ic_launcher = 0x7f020000
+jp.example.smsgateshare:drawable/ic_launcher_background = 0x7f010000
