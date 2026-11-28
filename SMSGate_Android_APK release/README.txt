@@ -34,7 +34,7 @@ SMSGate 共有SMS Androidアプリ（会話形式UI版）
 
 設定
 ----
-app/src/main/java/jp/example/smsgateshare/SmsApi.kt の SERVER / USERNAME / PASSWORD
+app/src/main/java/jp/example/smsgateshare/SmsApi.kt の35~37行目の SERVER / USERNAME / PASSWORD
 をSMSGateの設定に合わせてください（アプリ全体で共用しています）。
 
 ビルド
