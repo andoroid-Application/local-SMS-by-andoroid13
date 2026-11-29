@@ -3,7 +3,8 @@ SMSGate 共有SMS Androidアプリ（会話形式UI版）
 
 このプロジェクトは、SMSGate Android の Local API を利用する Android アプリです。
 従来の「送信フォーム＋受信履歴一覧」から、一般的なSMSアプリに近い会話形式の画面へ変更しています。
-
+https://sms-gate.app/
+からapkをダウンロードしてから使ってください。
 主な変更点
 ----------
 - SMSの受信履歴を電話番号ごとにまとめた会話一覧
@@ -36,6 +37,11 @@ SMSGate 共有SMS Androidアプリ（会話形式UI版）
 ----
 app/src/main/java/jp/example/smsgateshare/SmsApi.kt の35~37行目の SERVER / USERNAME / PASSWORD
 をSMSGateの設定に合わせてください（アプリ全体で共用しています）。
+現在は
+    private const val SERVER = "http://127.0.0.1:8080"
+    private const val USERNAME = "sms"
+    private const val PASSWORD = "12345678"
+に設定（仮）されています。
 
 ビルド
 ------
